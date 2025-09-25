@@ -1,0 +1,21 @@
+{
+  "simulate": true,
+  "iterations": 600,
+  "gain": 0.05,
+  "perturbation": 0.05,
+  "auto_tune": true,
+  "metric_average": 2048,
+  "settling_time": 0.005,
+  "control_min": -1.8,
+  "control_max": 1.8,
+  "transfer_frequencies": [5.0, 10.0, 20.0],
+  "transfer_duration": 1.0,
+  "transfer_amplitude": 0.01,
+  "noise_duration": 2.0,
+  "plot": true,
+  "auto_stages": [
+    {"iterations": 200, "gain_scale": 1.0, "perturbation_scale": 1.0},
+    {"iterations": 200, "gain_scale": 0.6, "perturbation_scale": 0.4},
+    {"iterations": 200, "gain_scale": 0.35, "perturbation_scale": 0.2}
+  ]
+}
