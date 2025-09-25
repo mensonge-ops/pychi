@@ -12,3 +12,4 @@ Welcome to pychi's documentation!
 
    readme_link
    pychi
+   red_pitaya_spgd_lock
